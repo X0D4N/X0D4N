@@ -31,75 +31,75 @@
 <p align="left">
 
   <a href="https://kotlinlang.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40" />
+    <img src="assets/icons/kotlin.png" alt="kotlin" width="40" height="40" />
   </a>
 
   <a href="https://developer.android.com/studio" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="androidstudio" width="40" height="40" />
+    <img src="assets/icons/androidstudio.png" alt="androidstudio" width="40" height="40" />
   </a>
 
   <a href="https://gradle.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg" alt="gradle" width="40" height="40" />
+    <img src="assets/icons/gradle.png" alt="gradle" width="40" height="40" />
   </a>
 
   <a href="https://www.python.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" />
+    <img src="assets/icons/python.png" alt="python" width="40" height="40" />
   </a>
 
   <a href="https://pytorch.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40" />
+    <img src="assets/icons/pytorch.png" alt="pytorch" width="40" height="40" />
   </a>
 
   <a href="https://opencv.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="opencv" width="40" height="40" />
+    <img src="assets/icons/opencv.png" alt="opencv" width="40" height="40" />
   </a>
 
   <a href="https://fastapi.tiangolo.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40" />
+    <img src="assets/icons/fastapi.png" alt="fastapi" width="40" height="40" />
   </a>
 
   <a href="https://isocpp.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" />
+    <img src="assets/icons/cplusplus.png" alt="cplusplus" width="40" height="40" />
   </a>
 
   <a href="https://en.cppreference.com/w/c" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" />
+    <img src="assets/icons/c.png" alt="c" width="40" height="40" />
   </a>
 
   <a href="https://cmake.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg" alt="cmake" width="40" height="40" />
+    <img src="assets/icons/cmake.png" alt="cmake" width="40" height="40" />
   </a>
 
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
+    <img src="assets/icons/javascript.png" alt="javascript" width="40" height="40" />
   </a>
 
   <a href="https://www.w3.org/html/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" />
+    <img src="assets/icons/html5.png" alt="html5" width="40" height="40" />
   </a>
 
   <a href="https://www.w3.org/css/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" />
+    <img src="assets/icons/css3.png" alt="css3" width="40" height="40" />
   </a>
 
   <a href="https://www.gnu.org/software/bash/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40" />
+    <img src="assets/icons/bash.png" alt="bash" width="40" height="40" />
   </a>
 
   <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="powershell" width="40" height="40" />
+    <img src="assets/icons/powershell.png" alt="powershell" width="40" height="40" />
   </a>
 
   <a href="https://www.kernel.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40" />
+    <img src="assets/icons/linux.png" alt="linux" width="40" height="40" />
   </a>
 
   <a href="https://git-scm.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40" />
+    <img src="assets/icons/git.png" alt="git" width="40" height="40" />
   </a>
 
   <a href="https://www.kali.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kalilinux/kalilinux-original.svg" alt="kalilinux" width="40" height="40" />
+    <img src="assets/icons/kalilinux.png" alt="kalilinux" width="40" height="40" />
   </a>
 
 </p>
@@ -108,8 +108,7 @@
   <a href="https://www.metasploit.com" target="_blank"><img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" /></a>
   <a href="https://nmap.org" target="_blank"><img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logoColor=white" alt="Nmap" /></a>
   <a href="https://portswigger.net/burp" target="_blank"><img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" /></a>
-  <a href="https://claude.ai" target="_blank"><img src="https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /></a>
-  <a href="https://chatgpt.com" target="_blank"><img src="https://img.shields.io/badge/ChatGPT-0d1117?style=for-the-badge&logoColor=white" alt="ChatGPT" /></a>
+  <a href="https://ollama.com" target="_blank"><img src="https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" /></a>
   <a href="https://huggingface.co" target="_blank"><img src="https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face" /></a>
 </p>
 
