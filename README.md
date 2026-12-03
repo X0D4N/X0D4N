@@ -17,15 +17,6 @@
 <br>
 <br>
 
-**GitHub Stats**
-
-<br>
-
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=X0D4N&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="420" alt="X0D4N's GitHub stats" /> <img src="https://streak-stats.demolab.com/?user=X0D4N&theme=github-dark-blue&hide_border=true" width="420" alt="X0D4N's GitHub contribution streak" />
-
-<br>
-<br>
-
 **Languages and Tools**
 
 <br>
