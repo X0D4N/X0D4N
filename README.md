@@ -21,7 +21,7 @@
 
 <br>
 
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=X0D4N&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="420" alt="X0D4N's GitHub stats" /> <img src="https://streak-stats.demolab.com/?user=X0D4N&theme=github-dark-blue&hide_border=true" width="420" alt="X0D4N's GitHub contribution streak" />
+<img src="https://github-readme-stats-one-bice.vercel.app/api?username=X0D4N&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=39d353&icon_color=39d353&ring_color=39d353" width="420" alt="X0D4N's GitHub stats" /> <img src="https://streak-stats.demolab.com/?user=X0D4N&theme=github-dark-blue&hide_border=true&ring=39d353&fire=39d353&currStreakNum=39d353&currStreakLabel=39d353&sideNums=39d353" width="420" alt="X0D4N's GitHub contribution streak" />
 
 <br>
 <br>
