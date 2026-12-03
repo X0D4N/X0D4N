@@ -17,21 +17,92 @@
 <br>
 <br>
 
-**Languages and Tools**
+<h3 align="left">Languages and Tools:</h3>
+
+<p align="left">
+
+  <a href="https://kotlinlang.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40" />
+  </a>
+
+  <a href="https://developer.android.com/studio" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="androidstudio" width="40" height="40" />
+  </a>
+
+  <a href="https://gradle.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg" alt="gradle" width="40" height="40" />
+  </a>
+
+  <a href="https://www.python.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" />
+  </a>
+
+  <a href="https://pytorch.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40" />
+  </a>
+
+  <a href="https://opencv.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="opencv" width="40" height="40" />
+  </a>
+
+  <a href="https://fastapi.tiangolo.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40" />
+  </a>
+
+  <a href="https://isocpp.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" />
+  </a>
+
+  <a href="https://en.cppreference.com/w/c" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" />
+  </a>
+
+  <a href="https://cmake.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg" alt="cmake" width="40" height="40" />
+  </a>
+
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
+  </a>
+
+  <a href="https://www.w3.org/html/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" />
+  </a>
+
+  <a href="https://www.w3.org/css/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" />
+  </a>
+
+  <a href="https://www.gnu.org/software/bash/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40" />
+  </a>
+
+  <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="powershell" width="40" height="40" />
+  </a>
+
+  <a href="https://www.kernel.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40" />
+  </a>
+
+  <a href="https://git-scm.com" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40" />
+  </a>
+
+  <a href="https://www.kali.org" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kalilinux/kalilinux-original.svg" alt="kalilinux" width="40" height="40" />
+  </a>
+
+</p>
+
+<p align="left">
+  <a href="https://www.metasploit.com" target="_blank"><img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" /></a>
+  <a href="https://nmap.org" target="_blank"><img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logoColor=white" alt="Nmap" /></a>
+  <a href="https://portswigger.net/burp" target="_blank"><img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" /></a>
+  <a href="https://claude.ai" target="_blank"><img src="https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /></a>
+  <a href="https://chatgpt.com" target="_blank"><img src="https://img.shields.io/badge/ChatGPT-0d1117?style=for-the-badge&logoColor=white" alt="ChatGPT" /></a>
+  <a href="https://huggingface.co" target="_blank"><img src="https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face" /></a>
+</p>
 
 <br>
-
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,python,pytorch,opencv,fastapi,cpp,c,cmake,js,html,css,bash,powershell,linux,git,github,kali&perline=10" alt="Languages and tools: Kotlin, Android Studio, Gradle, Python, PyTorch, OpenCV, FastAPI, C++, C, CMake, JavaScript, HTML, CSS, Bash, PowerShell, Linux, Git, GitHub, Kali Linux" />
-
-<br>
-
-[![Metasploit](https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=white)](https://www.metasploit.com)
-[![Nmap](https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logoColor=white)](https://nmap.org)
-[![Burp Suite](https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/burp)
-[![Claude](https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai)
-[![ChatGPT](https://img.shields.io/badge/ChatGPT-0d1117?style=for-the-badge&logoColor=white)](https://chatgpt.com)
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co)
-
-<br>
-
 </div>
