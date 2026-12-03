@@ -42,6 +42,15 @@
 <br>
 <br>
 
+**Star History**
+
+<br>
+
+[![Star History Chart](https://api.star-history.com/svg?repos=X0D4N/Open-Essential,X0D4N/Bmax&type=Date&theme=dark)](https://star-history.com/#X0D4N/Open-Essential&X0D4N/Bmax&Date)
+
+<br>
+<br>
+
 **Languages and Tools**
 
 <br>
