@@ -24,22 +24,6 @@
 <img src="https://github-readme-stats-one-bice.vercel.app/api?username=X0D4N&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="420" alt="X0D4N's GitHub stats" /> <img src="https://streak-stats.demolab.com/?user=X0D4N&theme=github-dark-blue&hide_border=true" width="420" alt="X0D4N's GitHub contribution streak" />
 
 <br>
-
-<img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=X0D4N&layout=compact&theme=github_dark&hide_border=true" width="420" alt="X0D4N's top languages" />
-
-<br>
-<br>
-
-**Connect with me**
-
-<br>
-
-[![X](https://img.shields.io/badge/X-@CypherLynx-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CypherLynx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-fahadcyphon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahadcyphon)
-[![Instagram](https://img.shields.io/badge/Instagram-faha.xdh-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/faha.xdh)
-[![Portfolio](https://img.shields.io/badge/Portfolio-fahadabd.is--a.dev-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fahadabd.is-a.dev)
-
-<br>
 <br>
 
 **Languages and Tools**
