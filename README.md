@@ -39,7 +39,7 @@
   </a>
 
   <a href="https://gradle.org" target="_blank">
-    <img src="assets/icons/gradle.png" alt="gradle" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/gradle-dark.png"><img src="assets/icons/gradle-light.png" alt="gradle" width="40" height="40" /></picture>
   </a>
 
   <a href="https://www.python.org" target="_blank">
@@ -67,7 +67,7 @@
   </a>
 
   <a href="https://cmake.org" target="_blank">
-    <img src="assets/icons/cmake.png" alt="cmake" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/cmake-dark.png"><img src="assets/icons/cmake-light.png" alt="cmake" width="40" height="40" /></picture>
   </a>
 
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
@@ -83,7 +83,7 @@
   </a>
 
   <a href="https://www.gnu.org/software/bash/" target="_blank">
-    <img src="assets/icons/bash.png" alt="bash" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/bash-dark.png"><img src="assets/icons/bash-light.png" alt="bash" width="40" height="40" /></picture>
   </a>
 
   <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank">
@@ -91,7 +91,7 @@
   </a>
 
   <a href="https://www.kernel.org" target="_blank">
-    <img src="assets/icons/linux.png" alt="linux" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linux-dark.png"><img src="assets/icons/linux-light.png" alt="linux" width="40" height="40" /></picture>
   </a>
 
   <a href="https://git-scm.com" target="_blank">
@@ -99,7 +99,7 @@
   </a>
 
   <a href="https://www.kali.org" target="_blank">
-    <img src="assets/icons/kalilinux.png" alt="kalilinux" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/kalilinux-dark.png"><img src="assets/icons/kalilinux-light.png" alt="kalilinux" width="40" height="40" /></picture>
   </a>
 
 </p>
