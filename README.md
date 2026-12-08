@@ -31,75 +31,75 @@
 <p align="left">
 
   <a href="https://kotlinlang.org" target="_blank">
-    <img src="assets/icons/kotlin-v2.png" alt="kotlin" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/kotlin-white.svg"><img src="assets/icons/mono/kotlin-black.svg" alt="kotlin" width="40" height="40" /></picture>
   </a>
 
   <a href="https://developer.android.com/studio" target="_blank">
-    <img src="assets/icons/androidstudio-v2.png" alt="androidstudio" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/androidstudio-white.svg"><img src="assets/icons/mono/androidstudio-black.svg" alt="androidstudio" width="40" height="40" /></picture>
   </a>
 
   <a href="https://gradle.org" target="_blank">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/gradle-dark-v2.png"><img src="assets/icons/gradle-light-v2.png" alt="gradle" width="40" height="40" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/gradle-white.svg"><img src="assets/icons/mono/gradle-black.svg" alt="gradle" width="40" height="40" /></picture>
   </a>
 
   <a href="https://www.python.org" target="_blank">
-    <img src="assets/icons/python-v2.png" alt="python" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/python-white.svg"><img src="assets/icons/mono/python-black.svg" alt="python" width="40" height="40" /></picture>
   </a>
 
   <a href="https://pytorch.org" target="_blank">
-    <img src="assets/icons/pytorch-v2.png" alt="pytorch" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/pytorch-white.svg"><img src="assets/icons/mono/pytorch-black.svg" alt="pytorch" width="40" height="40" /></picture>
   </a>
 
   <a href="https://opencv.org" target="_blank">
-    <img src="assets/icons/opencv-v2.png" alt="opencv" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/opencv-white.svg"><img src="assets/icons/mono/opencv-black.svg" alt="opencv" width="40" height="40" /></picture>
   </a>
 
   <a href="https://fastapi.tiangolo.com" target="_blank">
-    <img src="assets/icons/fastapi-v2.png" alt="fastapi" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/fastapi-white.svg"><img src="assets/icons/mono/fastapi-black.svg" alt="fastapi" width="40" height="40" /></picture>
   </a>
 
   <a href="https://isocpp.org" target="_blank">
-    <img src="assets/icons/cplusplus-v2.png" alt="cplusplus" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/cplusplus-white.svg"><img src="assets/icons/mono/cplusplus-black.svg" alt="cplusplus" width="40" height="40" /></picture>
   </a>
 
   <a href="https://en.cppreference.com/w/c" target="_blank">
-    <img src="assets/icons/c-v2.png" alt="c" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/c-white.svg"><img src="assets/icons/mono/c-black.svg" alt="c" width="40" height="40" /></picture>
   </a>
 
   <a href="https://cmake.org" target="_blank">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/cmake-dark-v2.png"><img src="assets/icons/cmake-light-v2.png" alt="cmake" width="40" height="40" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/cmake-white.svg"><img src="assets/icons/mono/cmake-black.svg" alt="cmake" width="40" height="40" /></picture>
   </a>
 
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="assets/icons/javascript-v2.png" alt="javascript" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/javascript-white.svg"><img src="assets/icons/mono/javascript-black.svg" alt="javascript" width="40" height="40" /></picture>
   </a>
 
   <a href="https://www.w3.org/html/" target="_blank">
-    <img src="assets/icons/html5-v2.png" alt="html5" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/html5-white.svg"><img src="assets/icons/mono/html5-black.svg" alt="html5" width="40" height="40" /></picture>
   </a>
 
   <a href="https://www.w3.org/css/" target="_blank">
-    <img src="assets/icons/css3-v2.png" alt="css3" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/css3-white.svg"><img src="assets/icons/mono/css3-black.svg" alt="css3" width="40" height="40" /></picture>
   </a>
 
   <a href="https://www.gnu.org/software/bash/" target="_blank">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/bash-dark-v2.png"><img src="assets/icons/bash-light-v2.png" alt="bash" width="40" height="40" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/gnubash-white.svg"><img src="assets/icons/mono/gnubash-black.svg" alt="bash" width="40" height="40" /></picture>
   </a>
 
   <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank">
-    <img src="assets/icons/powershell-v2.png" alt="powershell" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/powershell-white.svg"><img src="assets/icons/mono/powershell-black.svg" alt="powershell" width="40" height="40" /></picture>
   </a>
 
   <a href="https://www.kernel.org" target="_blank">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linux-dark-v2.png"><img src="assets/icons/linux-light-v2.png" alt="linux" width="40" height="40" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/linux-white.svg"><img src="assets/icons/mono/linux-black.svg" alt="linux" width="40" height="40" /></picture>
   </a>
 
   <a href="https://git-scm.com" target="_blank">
-    <img src="assets/icons/git-v2.png" alt="git" width="40" height="40" />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/git-white.svg"><img src="assets/icons/mono/git-black.svg" alt="git" width="40" height="40" /></picture>
   </a>
 
   <a href="https://www.kali.org" target="_blank">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/kalilinux-dark-v2.png"><img src="assets/icons/kalilinux-light-v2.png" alt="kalilinux" width="40" height="40" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mono/kalilinux-white.svg"><img src="assets/icons/mono/kalilinux-black.svg" alt="kalilinux" width="40" height="40" /></picture>
   </a>
 
 </p>
